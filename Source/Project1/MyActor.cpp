@@ -11,6 +11,7 @@ AMyActor::AMyActor()
 
 }
 
+
 // Called when the game starts or when spawned
 void AMyActor::BeginPlay()
 {
